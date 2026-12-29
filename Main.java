@@ -46,7 +46,7 @@ public class Main{
     
     public static void main(String[] args){
         System.out.println(LocalDate.now());
-        System.out.println("=== Helpdesk Ticket System ===");
+        System.out.println("=== Resolvo Ticket System ===");
         String[] titles = {"Printer not working" , "VPN down", "Password Reset"};
         int[] priorities = {2 , 1, 3};
         boolean[] open = {false , true , true};
